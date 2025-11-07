@@ -3,7 +3,7 @@
       <a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-327FC7.svg?logo=github&logoColor=white"></a>
       <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00f.svg?logo=mysql&logoColor=white"></a>
       <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-F3F4F5?logo=postgresql&logoColor=white"></a>
-      <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
+      <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624&logo=linux&logoColor=black"></a>
     
   </p>
 
