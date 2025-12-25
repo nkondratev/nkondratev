@@ -1,6 +1,7 @@
 <h1 style="text-align: center;">Hi there 👋 I am a backend developer</h1>
   <p>
-      <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00f.svg?logo=mysql&logoColor=white"></a>
+    https://img.shields.io/badge/PostgreSQL-%2311ABFF.svg?&logo=postgresql&logoColor=white
+      <a href="#"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%2311ABFF.svg?&logo=postgresql&logoColor=white"></a>
       <!-- <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/postgres-%23316192.svg?&logo=postgresql&logoColor=white"></a> -->
       <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?&logo=linux&logoColor=black"></a>
       <a href="#"><img alt="Go" src="https://img.shields.io/badge/go-%2300ADD8.svg?&logo=go&logoColor=white"></a>
